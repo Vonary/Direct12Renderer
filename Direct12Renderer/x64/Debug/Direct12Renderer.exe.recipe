@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project>
+  <ProjectOutputs>
+    <ProjectOutput>
+      <FullPath>W:\VisualStudioWorkshop\Direct12Renderer\x64\Debug\Direct12Renderer.exe</FullPath>
+    </ProjectOutput>
+  </ProjectOutputs>
+  <ContentFiles>
+    <ContentFile>
+      <FullPath>W:\VisualStudioWorkshop\Direct12Renderer\Direct12Renderer\pixelShader.cso</FullPath>
+    </ContentFile>
+    <ContentFile>
+      <FullPath>W:\VisualStudioWorkshop\Direct12Renderer\Direct12Renderer\vertexShader.cso</FullPath>
+    </ContentFile>
+  </ContentFiles>
+  <SatelliteDlls />
+  <NonRecipeFileRefs />
+</Project>

@@ -1,0 +1,60 @@
+﻿  正在扫描源以查找模块依赖项...
+  main.cpp
+W:\VisualStudioWorkshop\Direct12Renderer\Direct12Renderer\main.cpp(1,1): warning C4828: 文件包含在偏移 0x4342 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+W:\VisualStudioWorkshop\Direct12Renderer\Direct12Renderer\main.cpp(1,1): warning C4828: 文件包含在偏移 0x4344 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+W:\VisualStudioWorkshop\Direct12Renderer\Direct12Renderer\main.cpp(1,1): warning C4828: 文件包含在偏移 0x4347 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+W:\VisualStudioWorkshop\Direct12Renderer\Direct12Renderer\main.cpp(1,1): warning C4828: 文件包含在偏移 0x4349 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+W:\VisualStudioWorkshop\Direct12Renderer\Direct12Renderer\main.cpp(1,1): warning C4828: 文件包含在偏移 0x434c 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+W:\VisualStudioWorkshop\Direct12Renderer\Direct12Renderer\main.cpp(1,1): warning C4828: 文件包含在偏移 0x434e 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+W:\VisualStudioWorkshop\Direct12Renderer\Direct12Renderer\main.cpp(1,1): warning C4828: 文件包含在偏移 0x434f 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+W:\VisualStudioWorkshop\Direct12Renderer\Direct12Renderer\main.cpp(1,1): warning C4828: 文件包含在偏移 0x4352 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+W:\VisualStudioWorkshop\Direct12Renderer\Direct12Renderer\main.cpp(1,1): warning C4828: 文件包含在偏移 0x4353 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+W:\VisualStudioWorkshop\Direct12Renderer\Direct12Renderer\main.cpp(1,1): warning C4828: 文件包含在偏移 0x4357 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+W:\VisualStudioWorkshop\Direct12Renderer\Direct12Renderer\main.cpp(1,1): warning C4828: 文件包含在偏移 0x435a 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+W:\VisualStudioWorkshop\Direct12Renderer\Direct12Renderer\main.cpp(1,1): warning C4828: 文件包含在偏移 0x435c 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+W:\VisualStudioWorkshop\Direct12Renderer\Direct12Renderer\main.cpp(1,1): warning C4828: 文件包含在偏移 0x435e 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+W:\VisualStudioWorkshop\Direct12Renderer\Direct12Renderer\main.cpp(1,1): warning C4828: 文件包含在偏移 0x435f 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+W:\VisualStudioWorkshop\Direct12Renderer\Direct12Renderer\main.cpp(1,1): warning C4828: 文件包含在偏移 0x4474 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+W:\VisualStudioWorkshop\Direct12Renderer\Direct12Renderer\main.cpp(1,1): warning C4828: 文件包含在偏移 0x4476 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+W:\VisualStudioWorkshop\Direct12Renderer\Direct12Renderer\main.cpp(1,1): warning C4828: 文件包含在偏移 0x4477 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+W:\VisualStudioWorkshop\Direct12Renderer\Direct12Renderer\main.cpp(1,1): warning C4828: 文件包含在偏移 0x4478 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+W:\VisualStudioWorkshop\Direct12Renderer\Direct12Renderer\main.cpp(1,1): warning C4828: 文件包含在偏移 0x447a 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+W:\VisualStudioWorkshop\Direct12Renderer\Direct12Renderer\main.cpp(1,1): warning C4828: 文件包含在偏移 0x447b 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+W:\VisualStudioWorkshop\Direct12Renderer\Direct12Renderer\main.cpp(1,1): warning C4828: 文件包含在偏移 0x447d 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+W:\VisualStudioWorkshop\Direct12Renderer\Direct12Renderer\main.cpp(1,1): warning C4828: 文件包含在偏移 0x4480 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+W:\VisualStudioWorkshop\Direct12Renderer\Direct12Renderer\main.cpp(1,1): warning C4828: 文件包含在偏移 0x4482 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+W:\VisualStudioWorkshop\Direct12Renderer\Direct12Renderer\main.cpp(1,1): warning C4828: 文件包含在偏移 0x4484 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+W:\VisualStudioWorkshop\Direct12Renderer\Direct12Renderer\main.cpp(1,1): warning C4828: 文件包含在偏移 0x4485 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+W:\VisualStudioWorkshop\Direct12Renderer\Direct12Renderer\main.cpp(1,1): warning C4828: 文件包含在偏移 0x46b0 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+W:\VisualStudioWorkshop\Direct12Renderer\Direct12Renderer\main.cpp(1,1): warning C4828: 文件包含在偏移 0x46b1 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+W:\VisualStudioWorkshop\Direct12Renderer\Direct12Renderer\main.cpp(1,1): warning C4828: 文件包含在偏移 0x46b6 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+W:\VisualStudioWorkshop\Direct12Renderer\Direct12Renderer\main.cpp(1,1): warning C4828: 文件包含在偏移 0x46b8 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+W:\VisualStudioWorkshop\Direct12Renderer\Direct12Renderer\main.cpp(1,1): warning C4828: 文件包含在偏移 0x46ba 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+W:\VisualStudioWorkshop\Direct12Renderer\Direct12Renderer\main.cpp(1,1): warning C4828: 文件包含在偏移 0x46bb 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+W:\VisualStudioWorkshop\Direct12Renderer\Direct12Renderer\main.cpp(1,1): warning C4828: 文件包含在偏移 0x4f63 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+W:\VisualStudioWorkshop\Direct12Renderer\Direct12Renderer\main.cpp(1,1): warning C4828: 文件包含在偏移 0x4f65 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+W:\VisualStudioWorkshop\Direct12Renderer\Direct12Renderer\main.cpp(1,1): warning C4828: 文件包含在偏移 0x4f66 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+W:\VisualStudioWorkshop\Direct12Renderer\Direct12Renderer\main.cpp(1,1): warning C4828: 文件包含在偏移 0x4f69 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+W:\VisualStudioWorkshop\Direct12Renderer\Direct12Renderer\main.cpp(1,1): warning C4828: 文件包含在偏移 0x4f6b 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+W:\VisualStudioWorkshop\Direct12Renderer\Direct12Renderer\main.cpp(1,1): warning C4828: 文件包含在偏移 0x4f6d 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+W:\VisualStudioWorkshop\Direct12Renderer\Direct12Renderer\main.cpp(1,1): warning C4828: 文件包含在偏移 0x4f6e 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+W:\VisualStudioWorkshop\Direct12Renderer\Direct12Renderer\main.cpp(1,1): warning C4828: 文件包含在偏移 0x4f6f 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+W:\VisualStudioWorkshop\Direct12Renderer\Direct12Renderer\main.cpp(1,1): warning C4828: 文件包含在偏移 0x4f71 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+W:\VisualStudioWorkshop\Direct12Renderer\Direct12Renderer\main.cpp(1,1): warning C4828: 文件包含在偏移 0x4f74 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+W:\VisualStudioWorkshop\Direct12Renderer\Direct12Renderer\main.cpp(1,1): warning C4828: 文件包含在偏移 0x4f75 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+W:\VisualStudioWorkshop\Direct12Renderer\Direct12Renderer\main.cpp(1,1): warning C4828: 文件包含在偏移 0x4f76 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+W:\VisualStudioWorkshop\Direct12Renderer\Direct12Renderer\main.cpp(1,1): warning C4828: 文件包含在偏移 0x4f77 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+W:\VisualStudioWorkshop\Direct12Renderer\Direct12Renderer\main.cpp(1,1): warning C4828: 文件包含在偏移 0x4f7d 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+W:\VisualStudioWorkshop\Direct12Renderer\Direct12Renderer\main.cpp(1,1): warning C4828: 文件包含在偏移 0x4f7e 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+W:\VisualStudioWorkshop\Direct12Renderer\Direct12Renderer\main.cpp(1,1): warning C4828: 文件包含在偏移 0x4f84 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+W:\VisualStudioWorkshop\Direct12Renderer\Direct12Renderer\main.cpp(19,7): warning C4101: “KeyState”: 未引用的局部变量
+W:\VisualStudioWorkshop\Direct12Renderer\Direct12Renderer\main.cpp(141,25): warning C4244: “参数”: 从“int”转换到“float”，可能丢失数据
+W:\VisualStudioWorkshop\Direct12Renderer\Direct12Renderer\main.cpp(141,18): warning C4244: “参数”: 从“int”转换到“float”，可能丢失数据
+W:\VisualStudioWorkshop\Direct12Renderer\Direct12Renderer\main.cpp(301,28): warning C4244: “参数”: 从“UINT64”转换到“UINT”，可能丢失数据
+W:\VisualStudioWorkshop\Direct12Renderer\Direct12Renderer\main.cpp(330,28): warning C4244: “参数”: 从“UINT64”转换到“UINT”，可能丢失数据
+W:\VisualStudioWorkshop\Direct12Renderer\Direct12Renderer\main.cpp(508,121): warning C4244: “参数”: 从“UINT64”转换到“UINT”，可能丢失数据
+W:\VisualStudioWorkshop\Direct12Renderer\Direct12Renderer\main.cpp(509,121): warning C4244: “参数”: 从“UINT64”转换到“UINT”，可能丢失数据
+W:\VisualStudioWorkshop\Direct12Renderer\Direct12Renderer\main.cpp(515,83): warning C4244: “参数”: 从“float”转换到“UINT8”，可能丢失数据
+W:\VisualStudioWorkshop\Direct12Renderer\Direct12Renderer\main.cpp(560,13): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+W:\VisualStudioWorkshop\Direct12Renderer\Direct12Renderer\main.cpp(347,27): warning C4101: “descRange”: 未引用的局部变量
+  Direct12Renderer.vcxproj -> W:\VisualStudioWorkshop\Direct12Renderer\x64\Debug\Direct12Renderer.exe

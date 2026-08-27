@@ -1,0 +1,22 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "x64\\Debug\\camera.h.obj",
+            "outputs": [
+                "W:\\VisualStudioWorkshop\\Direct12Renderer\\Direct12Renderer\\x64\\Debug\\vc143.pdb",
+                "x64\\Debug\\",
+                "W:\\VisualStudioWorkshop\\Direct12Renderer\\Direct12Renderer\\x64\\Debug\\camera.h.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "camera.h",
+                    "source-path": "w:\\visualstudioworkshop\\direct12renderer\\direct12renderer\\camera.h",
+                    "lookup-method": "absolute"
+                }
+            ],
+            "requires": []
+        }
+    ]
+}

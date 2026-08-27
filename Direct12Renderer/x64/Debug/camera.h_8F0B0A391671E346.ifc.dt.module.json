@@ -1,0 +1,22 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "x64\\Debug\\camera.obj",
+            "outputs": [
+                "x64\\Debug\\camera.h_8F0B0A391671E346.ifc.dt.module.json",
+                "x64\\Debug\\camera.h_8F0B0A391671E346.ifc.dt.d.json",
+                "x64\\Debug\\camera.h.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "W:\\VisualStudioWorkshop\\Direct12Renderer\\Direct12Renderer\\camera.h",
+                    "source-path": "w:\\visualstudioworkshop\\direct12renderer\\direct12renderer\\camera.h",
+                    "lookup-method": "absolute"
+                }
+            ],
+            "requires": []
+        }
+    ]
+}
